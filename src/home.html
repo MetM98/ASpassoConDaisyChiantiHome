@@ -429,6 +429,7 @@
           <div class="card card--night reveal">
             <div class="card__head">{{ icon('mail') }}<h3 class="h4">{{ t.booking.contacts_title }}</h3></div>
             <ul class="contacts">
+              {% if site.whatsapp %}<li><a href="https://wa.me/{{ site.whatsapp }}" target="_blank" rel="noopener">{{ icon('whatsapp') }}<div class="contacts__text"><span>{{ site.whatsapp_display or site.whatsapp }}</span><small class="contacts__note">{{ t.booking.whatsapp_note }}</small></div><span class="sr-only"> {{ t.ui.new_tab }}</span></a></li>{% endif %}
               <li><a href="mailto:{{ site.email }}">{{ icon('mail') }}<span>{{ site.email }}</span></a></li>
               {% if site.phone %}<li><a href="tel:{{ site.phone | replace(' ', '') }}">{{ icon('phone') }}<span>{{ site.phone }}</span></a></li>{% endif %}
               {% if site.instagram %}<li><a href="https://instagram.com/{{ site.instagram }}" target="_blank" rel="noopener">{{ icon('instagram') }}<span>@{{ site.instagram }}</span></a></li>{% endif %}

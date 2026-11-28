@@ -3,8 +3,8 @@
   "locale": "de_DE",
   "lang_name": "Deutsch",
   "meta": {
-    "title": "A spasso con Daisy · Chianti Home — Ferienwohnungen mit Hund · Toskana",
-    "description": "Zwei Ferienwohnungen im Chianti Classico, 25 km von Florenz und Siena. Pool, Sauna, toskanisches Frühstück, Reben und Olivenhaine. Kleine Hunde willkommen.",
+    "title": "A spasso con Daisy · Chianti Home — Feriendomizile mit Hund · Toskana",
+    "description": "Zwei Feriendomizile im Chianti Classico, 25 km von Florenz und Siena. Pool, Sauna, toskanisches Frühstück, Reben und Olivenhaine. Kleine Hunde willkommen.",
     "og_image_alt": "Logo von A spasso con Daisy, Chianti Home"
   },
   "ui": {
@@ -22,7 +22,7 @@
   "nav": [
     {
       "href": "#apartments",
-      "label": "Wohnungen"
+      "label": "Domizile"
     },
     {
       "href": "#dogs",
@@ -53,7 +53,7 @@
   "hero": {
     "kicker": "Chianti Classico · Toskana",
     "logo_alt": "A spasso con Daisy — Chianti Home",
-    "tagline": "Zwei Ferienwohnungen im Herzen des Chianti Classico – wo auch kleine Vierbeiner zu Hause sind.",
+    "tagline": "Zwei Domizile im Herzen des Chianti Classico – wo auch kleine Vierbeiner zu Hause sind.",
     "facts": [
       {
         "icon": "pin",
@@ -112,12 +112,12 @@
   },
   "apartments": {
     "kicker": "Die Räume",
-    "title": "Zwei Wohnungen, eine Atmosphäre",
+    "title": "Zwei Domizile, eine Atmosphäre",
     "intro": "Behagliche, lichtdurchflutete Räume im klassischen Stil, in denen Gemälde, Skulpturen, Keramiken und Fotografien von der Toskana erzählen – in wechselnden Arrangements, die sich mit jeder Saison wandeln.",
     "building": {
       "image": "palazzina",
       "alt": "Aquarell-Illustration des gelben Hauses von A spasso con Daisy mit dem Park, der hölzernen Pergola und Daisy auf der blühenden Wiese",
-      "caption": "Unser Haus und der Park direkt davor – mit Daisy auf Wache."
+      "caption": "Mit Daisy auf Spaziergang im Park direkt vor dem Haus"
     },
     "units": [
       {
@@ -143,6 +143,10 @@
           {
             "icon": "kitchen",
             "text": "Kochnische"
+          },
+          {
+            "icon": "desk",
+            "text": "Schreibtisch und WLAN"
           }
         ]
       },
@@ -161,6 +165,10 @@
           {
             "icon": "bed",
             "text": "Doppelbett"
+          },
+          {
+            "icon": "fireplace",
+            "text": "Kamin"
           },
           {
             "icon": "kitchen",
@@ -597,6 +605,7 @@
     "calendar_text": "Schon bald sehen Sie hier die freien Termine und können auch über Airbnb buchen.",
     "calendar_badge": "In Kürze",
     "contacts_title": "Kontakt",
+    "whatsapp_note": "Nur Anrufe und Nachrichten per WhatsApp",
     "cancellation": {
       "title": "Stornierungsbedingungen",
       "items": [

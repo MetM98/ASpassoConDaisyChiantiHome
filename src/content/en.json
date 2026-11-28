@@ -3,8 +3,8 @@
   "locale": "en_GB",
   "lang_name": "English",
   "meta": {
-    "title": "A spasso con Daisy · Chianti Home — Dog-friendly apartments in Chianti",
-    "description": "Two apartments in the heart of Chianti Classico, 25 km from Florence and Siena. Pools, sauna, Tuscan breakfast, olive oil and wine tastings. Small dogs welcome.",
+    "title": "A spasso con Daisy · Chianti Home — Dog-friendly residences in Chianti",
+    "description": "Two residences in the heart of Chianti Classico, 25 km from Florence and Siena. Pools, sauna, Tuscan breakfast, olive oil and wine tastings. Small dogs welcome.",
     "og_image_alt": "A spasso con Daisy, Chianti Home logo"
   },
   "ui": {
@@ -22,7 +22,7 @@
   "nav": [
     {
       "href": "#apartments",
-      "label": "Apartments"
+      "label": "Residences"
     },
     {
       "href": "#dogs",
@@ -53,7 +53,7 @@
   "hero": {
     "kicker": "Chianti Classico · Tuscany",
     "logo_alt": "A spasso con Daisy — Chianti Home",
-    "tagline": "Two apartments in the heart of Chianti Classico, where even the smallest four-legged guests are made to feel at home.",
+    "tagline": "Two residences in the heart of Chianti Classico, where even the smallest four-legged guests are made to feel at home.",
     "facts": [
       {
         "icon": "pin",
@@ -112,12 +112,12 @@
   },
   "apartments": {
     "kicker": "The spaces",
-    "title": "Two apartments, one spirit",
+    "title": "Two residences, one spirit",
     "intro": "Intimate, light-filled rooms furnished in classic style, where paintings, sculpture, ceramics and photographs tell the story of Tuscany in displays that change with every season.",
     "building": {
       "image": "palazzina",
       "alt": "Watercolour illustration of the yellow apartment building of A spasso con Daisy, with the park, the wooden pergola and Daisy on the flowering lawn",
-      "caption": "Our building and the park right below it, with Daisy on watch."
+      "caption": "Out for a stroll with Daisy in the park below the house"
     },
     "units": [
       {
@@ -143,6 +143,10 @@
           {
             "icon": "kitchen",
             "text": "Kitchenette"
+          },
+          {
+            "icon": "desk",
+            "text": "Desk and Wi-Fi"
           }
         ]
       },
@@ -161,6 +165,10 @@
           {
             "icon": "bed",
             "text": "Double bed"
+          },
+          {
+            "icon": "fireplace",
+            "text": "Fireplace"
           },
           {
             "icon": "kitchen",
@@ -597,6 +605,7 @@
     "calendar_text": "Soon you’ll be able to see available dates here, and book on Airbnb too.",
     "calendar_badge": "Coming soon",
     "contacts_title": "Contact",
+    "whatsapp_note": "WhatsApp calls and messages only",
     "cancellation": {
       "title": "Cancellation policy",
       "items": [

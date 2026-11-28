@@ -3,8 +3,8 @@
   "locale": "it_IT",
   "lang_name": "Italiano",
   "meta": {
-    "title": "A spasso con Daisy · Chianti Home — Appartamenti dog-friendly nel Chianti Classico",
-    "description": "Due appartamenti nel cuore del Chianti Classico, a 25 km da Firenze e Siena. Piscina, sauna, colazione tipica, esperienze tra ulivi e vigneti. Cani di piccola taglia benvenuti.",
+    "title": "A spasso con Daisy · Chianti Home — Dimore dog-friendly nel Chianti Classico",
+    "description": "Due dimore nel cuore del Chianti Classico, a 25 km da Firenze e Siena. Piscina, sauna, colazione tipica, esperienze tra ulivi e vigneti. Cani di piccola taglia benvenuti.",
     "og_image_alt": "Logo di A spasso con Daisy, Chianti Home"
   },
   "ui": {
@@ -22,7 +22,7 @@
   "nav": [
     {
       "href": "#apartments",
-      "label": "Appartamenti"
+      "label": "Dimore"
     },
     {
       "href": "#dogs",
@@ -53,7 +53,7 @@
   "hero": {
     "kicker": "Chianti Classico · Toscana",
     "logo_alt": "A spasso con Daisy — Chianti Home",
-    "tagline": "Due appartamenti nel cuore del Chianti Classico, dove anche i piccoli amici a quattro zampe sono di casa.",
+    "tagline": "Due dimore nel cuore del Chianti Classico, dove anche i piccoli amici a quattro zampe sono di casa.",
     "facts": [
       {
         "icon": "pin",
@@ -112,12 +112,12 @@
   },
   "apartments": {
     "kicker": "Gli spazi",
-    "title": "Due appartamenti, un’unica atmosfera",
+    "title": "Due dimore, un’unica atmosfera",
     "intro": "Ambienti raccolti e luminosi, arredati in stile classico, dove dipinti, sculture, ceramiche e fotografie raccontano la Toscana con allestimenti che cambiano a ogni stagione.",
     "building": {
       "image": "palazzina",
       "alt": "Illustrazione ad acquerello della palazzina gialla di A spasso con Daisy, con il parco, il pergolato in legno e Daisy sul prato fiorito",
-      "caption": "La nostra palazzina e il parco sotto casa, con Daisy di guardia."
+      "caption": "A spasso con Daisy nel parco sotto casa"
     },
     "units": [
       {
@@ -143,6 +143,10 @@
           {
             "icon": "kitchen",
             "text": "Angolo cottura"
+          },
+          {
+            "icon": "desk",
+            "text": "Scrivania e Wi-Fi"
           }
         ]
       },
@@ -161,6 +165,10 @@
           {
             "icon": "bed",
             "text": "Letto matrimoniale"
+          },
+          {
+            "icon": "fireplace",
+            "text": "Caminetto"
           },
           {
             "icon": "kitchen",
@@ -597,6 +605,7 @@
     "calendar_text": "Presto potrete vedere qui le date libere e prenotare anche su Airbnb.",
     "calendar_badge": "In arrivo",
     "contacts_title": "Contatti",
+    "whatsapp_note": "Solo chiamate e messaggi WhatsApp",
     "cancellation": {
       "title": "Politica di cancellazione",
       "items": [
